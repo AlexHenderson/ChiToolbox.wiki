@@ -22,7 +22,11 @@ This approach uses MATLAB's built-in source control functionality to 'clone' the
 4. In the Manage Files Using Source Control dialog box enter the following information:
 	1. *Source control integration*: **Git**
 	2. *Repository path*: **https://github.com/AlexHenderson/ChiToolbox.git**
-	3. *Sandbox*: [this should be the folder you selected earlier, eg `C:\Users\\***\My Documents\MATLAB\ChiToolbox`];![](https://i.imgur.com/SMAlTSf.png)
+	3. *Sandbox*: [this should be the folder you selected earlier, eg `C:\Users\\***\My Documents\MATLAB\ChiToolbox`];   
+           [Yes, I know the image indicates bitbucket, but please use github until I can get an updated picture]  
+           ![](https://i.imgur.com/SMAlTSf.png)
+
+
 	4. Click 'Retrieve' and wait for the files to be transferred to your PC.  
 
 5. In the Current Folder browser window, right-click on ChiToolbox and select **Add to Path** > **Selected Files and Subfolders**   
