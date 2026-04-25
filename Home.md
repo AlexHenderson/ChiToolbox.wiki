@@ -14,7 +14,7 @@ If you find a problem with the Toolbox, please document the 'issue' on the Bitbu
 Follow [@ChiToolbox](https://twitter.com/ChiToolbox) on Twitter for notifications of code changes, new users, requests for feedback, suggestions for additional functionality etc. 
 
 ### Licence
-The ChiToolbox is copyright (c) 2014-2024 Alex Henderson   
+The ChiToolbox is copyright (c) 2014-2026 Alex Henderson   
 It is released under the GNU GPL 3.0 licence, a copy of which is included in the file collection, but which may also be found at [https://www.gnu.org/licenses/gpl-3.0.en.html](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 The licences of the included files, detailed in the [Credits section](Credits.md), are equally or more liberal in nature.  
