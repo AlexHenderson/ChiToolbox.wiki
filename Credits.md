@@ -114,3 +114,12 @@ Downloaded from Github 2020-05-06, (commit 5b84f95, 10 Mar, 2019)
 Available from [https://github.com/DrosteEffect/BrewerMap](https://github.com/DrosteEffect/BrewerMap)        
 See also [https://uk.mathworks.com/matlabcentral/fileexchange/45208-colorbrewer-attractive-and-distinctive-colormaps](https://uk.mathworks.com/matlabcentral/fileexchange/45208-colorbrewer-attractive-and-distinctive-colormaps)    
 
+## PerkinElmerFileImport
+PerkinElmerFileImport
+Version 1.0.0.0 by Ben Perston
+PerkinElmer IR data file import tools
+Available from [https://uk.mathworks.com/matlabcentral/fileexchange/22736-perkinelmer-ir-data-file-import-tools](https://uk.mathworks.com/matlabcentral/fileexchange/22736-perkinelmer-ir-data-file-import-tools)
+Note, code appears to be:  
+Copyright (C)2007 PerkinElmer Life and Analytical Sciences
+Stephen Westlake, Seer Green
+No licence provided
