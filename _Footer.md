@@ -1,1 +1,1 @@
-Copyright (c) 2014-2024 Alex Henderson
+Copyright (c) 2014-2026 Alex Henderson
